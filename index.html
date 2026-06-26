@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Atas Pengambilan Raportnya Dede Dari Abang</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body style="background-image: url(https://media.istockphoto.com/id/2225942962/id/foto/gunung-vestrahorn-islandia-merefleksikan-pantai-stokksnes-selama-blue-twilight-dusk.jpg?s=1024x1024&w=is&k=20&c=xNosQI3pQQmcwrqk_Ne1DnQGRgWtAMbbhzbfAihxejg=);"class="flex justify-center h-screen items-center"
+>
+
+<div class="bg-white border px-10 py-8 border-4 border-grey-300 shadow-lg shadow-blue-300 rounded-xl text-center animate__animated animate__backInDown m-8 w-80" id="Kartu">
+    <h1 class="text-3xl">Selamat Atas pengambilan Raportnya</h1>
+    <h1 class="text-4xl text-blue-500 font-bold animate__animated animate__pulse animate__infinite">Dede Vita</h1>
+    <button class="p-2 bg-blue-600 text-white rounded mt-5 hover:bg-blue-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="UbahKartu()">Klik disini dede!</button>
+</div>
+
+ <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@4.2.1/tsparticles.confetti.bundle.min.js"></script>
+ <script>
+   confetti({
+     particleCount: 100,
+     spread: 70,
+     origin: { y: .6 }
+   });
+   let Kartu = document.getElementById("Kartu");
+   function UbahKartu() {
+    Kartu.innerHTML = `<h1 class="font-semibold text-wrap animate__animated animate__zomIn">Selamat yaa sayanggg cantikkkuu 🤍🥹 Akhirnya udah ngambil rapot. Aku bangga banget sama kamu karena udah berusaha dan berjuang sampai sejauh ini. Apa pun hasilnya, buat aku kamu tetap cewek hebat yang nggak gampang nyerah. Semoga semua usaha kamu dibalas dengan hasil yang terbaik dan semoga ke depannya makin banyak hal baik yang datang ke kamu. Tetap semangat yaa cintakuuu, jangan lupa jaga kesehatan dan terus kejar semua mimpi kamu. Aku bakal selalu dukung dan bangga sama kamu. I love you so muchh 🤍🌷🕊️
+</h1>
+<h2 class="mt-3 animate__animated animate__fadeIn">- Dari : Abang Ajad -</h2>
+ <button 
+ class="p-2 bg-slate-600 text-white rounded mt-5 hover:bg-slate-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="refresh()">Tutup!</button>
+`;
+{
+    function refresh() {
+        location.reload();
+    }}
+    
+   }
+   </script> 
+
+          
+</body>
+</html>
